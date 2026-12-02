@@ -1,0 +1,54 @@
+{
+  "score_center": 5.611571119052734,
+  "score_scale": 4.246332965793332,
+  "residual_p99": 0.0024420390520865946,
+  "training": [
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c19_v1_skeletons_opening_consistent.npy",
+      "sha256": "902069e33c9fae587d76f886a9b8fac24157bf8f7ed6408e0b42e7fe0387f45f",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c19_v5_skeletons_opening_consistent.npy",
+      "sha256": "54d8dd4d647fb0b238baf406ad45888dfad099c18d883f4e9f702384c8786f32",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c70_v1_skeletons_opening_consistent.npy",
+      "sha256": "b15137dc8519bb69d550d3982690d858dadbd13f0373a26c8dd804391ea72335",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c70_v2_skeletons_opening_consistent.npy",
+      "sha256": "bffa9b73e79a48dcc5cb9c4eb48aee30bb2e31c96401d5cb8661406ffda3c679",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c73_v1_skeletons_opening_consistent.npy",
+      "sha256": "88c128c7d6dc82ef37d611009b4b085c786c488608dab77ffafa96bc655f46d1",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c73_v2_skeletons_opening_consistent.npy",
+      "sha256": "c1fee9e5af3ace2386e3df9302b7529e037226b5ba51dd78c95dfedd6fba1675",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c93_v1_skeletons_opening_consistent.npy",
+      "sha256": "e9c5f00650952c7633df2d7ebb9819e8c9afbe964257053447ccaabfdd964633",
+      "frames": 10000
+    },
+    {
+      "path": "/Users/elizabethduan/Documents/ChatGPT/Stable_diffusion/Japan_skeletons/opening_consistent/c93_v2_skeletons_opening_consistent.npy",
+      "sha256": "ed6db1935da69240fa7fd18a5abab4113d085f48759d0e3d42d02d2ce6fd6fb7",
+      "frames": 10000
+    }
+  ],
+  "training_fps": 20.0,
+  "target_fps": 14.0,
+  "step_p99": 3.408928019460032,
+  "converged": {
+    "shape": true,
+    "motion": true
+  }
+}

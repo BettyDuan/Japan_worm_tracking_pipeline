@@ -1,0 +1,27 @@
+# ---- data and large files: not in git (see README "Data and models") ----
+*.mp4
+*.avi
+*.h5
+*.npy
+*.keras
+*.zip
+models/
+output/
+skeletons_examples/
+rerouted/
+rerouted_smoothed/
+opening_consistent/
+corr_*/
+gmm_posture_model/retrained/
+# (gmm_posture_model/trained_model/ IS tracked: small .npz/.joblib/.json)
+
+# ---- Python / Jupyter / OS ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+
+# Small README preview; full recordings remain ignored.
+!docs/assets/video1_coiling_frames4482-4661.mp4

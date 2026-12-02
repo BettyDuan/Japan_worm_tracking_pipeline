@@ -1,0 +1,14 @@
+# Tested with Python 3.12 and these versions.
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+opencv-python==4.11.0.86
+scikit-image==0.25.2
+scikit-learn==1.5.2
+h5py==3.12.1
+tensorflow==2.19.0
+matplotlib==3.9.2
+tqdm==4.66.4
+fastdtw==0.3.4
+joblib==1.4.2
+jupyter
