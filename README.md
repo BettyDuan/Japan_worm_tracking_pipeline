@@ -1,3 +1,5 @@
+Note this pipeline is not the final version for tracking herm *C. elegans*. This pipeline serves as making a set of accurate skeletons for herms to create a reference set of worm body-shape Gaussian mixture models. The GMM is used to infer body shapes of herm for the final dataset.
+
 # Worm tracking pipeline
 
 Turns plate videos (one *C. elegans* per circular well) into a head-to-tail
