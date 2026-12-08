@@ -1,4 +1,4 @@
-This pipeline generates accurate skeletons of hermaphrodite *C. elegans* to build a reference set for fitting Gaussian mixture models (GMMs) of worm body shape. These models are then used as a starting point to infer body shapes in the final dataset. This is a preparatory step, not the final tracking pipeline for hermaphrodites.
+This pipeline generates accurate skeletons of hermaphrodite *C. elegans* to build a reference set for fitting Gaussian mixture models (GMMs) of worm body shape. These models are then used as a starting point to infer body shapes in the final dataset. This is a preparatory step, not the final tracking pipeline for hermaphrodites. The final pipeline will be available along with the publish of the paper.
 
 # Worm tracking pipeline
 
